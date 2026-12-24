@@ -25,9 +25,9 @@ window.NOI_DUNG = {
 
   // Lời chúc: mỗi dòng là một câu. Muốn thêm dòng thì chép thêm một dòng giống vậy.
   loiChuc: [
-    "Mong mùa đông này, yêu thương và may mắn luôn bên bạn,",
-    "dù tương lai có ra sao, chỉ cần bình an là đủ.",
-    "Chúc bạn luôn mỉm cười, một mùa đông thật ấm áp.",
+    "Mong mùa đông này, bạn tui siêu hạnh phúc và may mắn ,",
+    "Chúc bạn tôi đã thi xong, mong là bạn tôi sẽ có một con điểm thật vừa ý.",
+    "Chúc bạn luôn mỉm cười, một mùa đông thật ấm áp, về với gia đình phải thật vui vẻ nha.",
   ],
 
   // Câu chúc hiện ra mỗi lần bấm vào hộp quà dưới gốc cây
