@@ -32,11 +32,11 @@ window.NOI_DUNG = {
 
   // Câu chúc hiện ra mỗi lần bấm vào hộp quà dưới gốc cây
   chucKhiMoQua: [
-    "Chúc bạn một mùa Giáng Sinh thật ấm áp bên người thương ✨",
-    "Mong mọi điều ước của bạn sẽ thành hiện thực 🎄",
+    "Chúc bạn một mùa Giáng Sinh thật ấm áp ✨",
+    "Mong mọi may mắn sẽ luôn đến với bạn tôi nhá 🎄",
     "Bình an và hạnh phúc luôn ở bên bạn 💖",
-    "Năm mới an khang, vạn sự như ý ❄️",
-    "Cảm ơn vì đã ở bên nhau trong mùa đông này 🎁",
+    "Năm mới sắp tới rồi phải thật an khang, vạn sự như ý ❄️",
+    "Chiều mai rảnh giờ nào bảo bạn nhá bạn qua tặng quà cho nhá 🎁",
   ],
 
 };
